@@ -1,6 +1,7 @@
 | | Pebble | Nunjucks | Twig |
 |-|--------|----------|------|
 | extension | *.peb | *.njk | *.twig |
+| comments | {# foo #} | {# foo #} | {# foo #} |
 | print variable | {{ foo }} | {{ foo }} |  {{ foo }} |
 | filters | {{ foo \| length }} | {{ foo \| length }} | {{ foo \| length }} |
 | tags | {% tagName ... %}| {% tagName ... %}| {% tagName ... %} |
